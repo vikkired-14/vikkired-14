@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Vikas 👋
 
-<!--
-**vikkired-14/vikkired-14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Engineer (Java) transitioning into **AI Engineering** — focused on retrieval systems, vector databases, LLM tooling, concurrency, and resilient backend transport.
 
-Here are some ideas to get you started:
+### Open Source Contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Retrieval & Vector Databases — [`qdrant/qdrant-client`](https://github.com/qdrant/qdrant-client)
+- **[#1923](https://github.com/qdrant/qdrant-client/pull/1923)** *(open)* — Fail fast on non-retryable REST (`4xx`) and gRPC status codes in batch uploaders while keeping transient `5xx`, `408`, `JSONDecodeError`, and `UNAVAILABLE` retries.
+- **[#1924](https://github.com/qdrant/qdrant-client/pull/1924)** *(open)* — Fine-grained per-`(kind, model_name)` locking in `Embedder` to eliminate duplicate concurrent FastEmbed model loads, with deterministic `threading.Event` tests.
+- **[#1922](https://github.com/qdrant/qdrant-client/pull/1922)** *(open)* — Guard collapsed `float64` range in Distribution-Based Score Fusion (DBSF) against `ZeroDivisionError`.
+
+#### Agent Transport & Concurrency — [`langchain4j/langchain4j`](https://github.com/langchain4j/langchain4j) (`langchain4j-mcp`)
+- SSE transport protocol spec compliance and generation-guarded cache invalidation (`#7880`, `#7902`).
+
+#### LLM Integration — [`langchain-ai/langchain-google`](https://github.com/langchain-ai/langchain-google)
+- Multimodal base64 input decoding and async Gemini API handling (`#2238`).
+
+### Focus Areas
+- **Languages & Backend:** Java, Python (`asyncio`, `httpx`, `grpcio`, `pytest`), PostgreSQL (`pgvector`, FTS)
+- **AI & Retrieval:** Dense/sparse vectors, BM25, hybrid search (RRF & DBSF), payload filtering, MCP
