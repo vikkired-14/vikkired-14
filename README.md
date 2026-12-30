@@ -19,6 +19,9 @@ Backend Engineer (Java) transitioning into **AI Engineering** — focused on ret
 #### LLM Integration — [`langchain-ai/langchain-google`](https://github.com/langchain-ai/langchain-google)
 - **[#2238](https://github.com/langchain-ai/langchain-google/pull/2238)** *(open)* — Decode multiline base64 data URIs in `ImageBytesLoader` (`re.DOTALL`).
 
+### Projects
+- **[`qdrant-hybrid-eval`](https://github.com/vikkired-14/qdrant-hybrid-eval)** — Zero-Docker local Qdrant benchmark comparing Dense, BM25, RRF, DBSF, and pre- vs. post-filtering with `Recall@3`, `MRR@3`, and `NDCG@3` (synthetic multi-tenant fintech ticket dataset).
+
 ### Focus Areas
 - **Languages & Backend:** Java, Python (`asyncio`, `httpx`, `grpcio`, `pytest`), PostgreSQL (`pgvector`, FTS)
 - **AI & Retrieval:** Dense/sparse vectors, BM25, hybrid search (RRF & DBSF), payload filtering, MCP
